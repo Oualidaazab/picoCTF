@@ -1,14 +1,14 @@
 from gmpy2 import iroot
 from binascii import unhexlify
-
+# Public key 
 n = 70736025239265239976315088690174594021646654881626421461009089480870633400973
-
+# Cipher text 
 c=28822365203577929536184039125870638440692316100772583657817939349051546473185
 
 e =3
 
 for k in range(0, 2000000):
-    m, exact = iroot(c + k * n, e)
+    m, exact = iroot(c + k * n, e) 
     if not exact:
         continue
 
