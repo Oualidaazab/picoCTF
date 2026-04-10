@@ -20,4 +20,4 @@ try  :
     plain_text =bytes.fromhex(hex_m).decode('utf-8') 
 except UnicodeEncodeError : 
     plain_text =bytes.fromhex(hex_m).decode('utf-8',errors='ignore') 
-print(f'the flage is : {plain_text}') 
+print(f'the flag is : {plain_text}') 
